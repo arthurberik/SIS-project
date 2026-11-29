@@ -52,7 +52,6 @@ nav a:focus-visible {
     outline: none;
 }
 
-/* ---------- Põhisisu ---------- */
 main {
     max-width: 1000px;
     margin: 0 auto;
@@ -142,19 +141,6 @@ img {
     align-self: start;
 }
 
-footer {
-    margin-top: 40px;
-    padding: 24px 20px;
-    text-align: center;
-    background-color: var(--ink);
-    color: #c9d6dd;
-    font-size: 0.9rem;
-}
-
-footer p {
-    margin: 0 auto;
-}
-
 .facts {
     display: grid;
     grid-template-columns: 160px 1fr;
@@ -182,6 +168,41 @@ footer p {
     border-bottom: none;
 }
 
+.timeline {
+    list-style: none;
+    margin: 0 0 20px;
+    padding: 0 0 0 24px;
+    border-left: 3px solid var(--accent);
+}
+
+.timeline li {
+    position: relative;
+    margin-bottom: 18px;
+    padding-left: 4px;
+    max-width: 70ch;
+}
+
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: -34px;
+    top: 9px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--ink);
+}
+
+.timeline strong {
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.1rem;
+}
+
+.source {
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+}
 
 .hero {
     width: 100%;
@@ -226,7 +247,19 @@ main ol {
     padding-left: 24px;
 }
 
-/* ---------- Telefon ---------- */
+footer {
+    margin-top: 40px;
+    padding: 24px 20px;
+    text-align: center;
+    background-color: var(--ink);
+    color: #c9d6dd;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0 auto;
+}
+
 @media (max-width: 720px) {
     body {
         font-size: 16px;
