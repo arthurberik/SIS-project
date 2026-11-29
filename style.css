@@ -1,9 +1,9 @@
 :root {
-    --ink: #12303d;        
-    --ink-soft: #4a5f6b;  
-    --paper: #eef1f3;      
+    --ink: #12303d;
+    --ink-soft: #4a5f6b;
+    --paper: #eef1f3;
     --card: #ffffff;
-    --accent: #e0a526;     
+    --accent: #e0a526;
     --line: #d5dde2;
 }
 
@@ -52,6 +52,7 @@ nav a:focus-visible {
     outline: none;
 }
 
+/* ---------- Põhisisu ---------- */
 main {
     max-width: 1000px;
     margin: 0 auto;
@@ -154,6 +155,78 @@ footer p {
     margin: 0 auto;
 }
 
+.facts {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    margin: 0 0 20px;
+    background-color: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.facts dt,
+.facts dd {
+    margin: 0;
+    padding: 12px 20px;
+    border-bottom: 1px solid var(--line);
+}
+
+.facts dt {
+    font-weight: 600;
+    background-color: #f6f8f9;
+}
+
+.facts dt:last-of-type,
+.facts dd:last-of-type {
+    border-bottom: none;
+}
+
+
+.hero {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 8px 0 12px;
+}
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.highlight {
+    background-color: var(--card);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.highlight p {
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+}
+
+.highlight a {
+    color: var(--ink);
+    font-weight: 600;
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+.highlight a:hover {
+    text-decoration-color: var(--ink);
+}
+
+main ol {
+    padding-left: 24px;
+}
+
+/* ---------- Telefon ---------- */
 @media (max-width: 720px) {
     body {
         font-size: 16px;
@@ -182,5 +255,22 @@ footer p {
 
     .place img {
         height: 220px;
+    }
+
+    .facts {
+        grid-template-columns: 120px 1fr;
+    }
+
+    .facts dt,
+    .facts dd {
+        padding: 10px 12px;
+    }
+
+    .hero {
+        height: 220px;
+    }
+
+    .highlights {
+        grid-template-columns: 1fr;
     }
 }
