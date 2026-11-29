@@ -21,3 +21,20 @@ img {
     max-width: 100%;
     height: auto;
 }
+.place {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+.place h3 {
+    color: darkblue;
+    margin-top: 0;
+}
+
+.place img {
+    display: block;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
