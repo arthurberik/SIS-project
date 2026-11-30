@@ -1,0 +1,120 @@
+.place {
+    display: grid;
+    grid-template-columns: 420px 1fr;
+    grid-template-areas:
+        "title title"
+        "photo text";
+    column-gap: 28px;
+    row-gap: 16px;
+    background-color: var(--card);
+    padding: 24px;
+    margin-bottom: 28px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    border-left: 6px solid var(--accent);
+}
+
+.place h3 {
+    grid-area: title;
+}
+
+.place img {
+    grid-area: photo;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.place p {
+    grid-area: text;
+    margin: 0;
+    align-self: start;
+}
+
+.facts {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    margin: 0 0 20px;
+    background-color: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.facts dt,
+.facts dd {
+    margin: 0;
+    padding: 12px 20px;
+    border-bottom: 1px solid var(--line);
+}
+
+.facts dt {
+    font-weight: 600;
+    background-color: #f6f8f9;
+}
+
+.facts dt:last-of-type,
+.facts dd:last-of-type {
+    border-bottom: none;
+}
+
+.timeline {
+    list-style: none;
+    margin: 0 0 20px;
+    padding: 0 0 0 24px;
+    border-left: 3px solid var(--accent);
+}
+
+.timeline li {
+    position: relative;
+    margin-bottom: 18px;
+    padding-left: 4px;
+    max-width: 70ch;
+}
+
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: -31.5px;
+    top: 9px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--ink);
+}
+
+.timeline strong {
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.1rem;
+}
+
+.source {
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+}
+
+@media (max-width: 720px) {
+    .place {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "title"
+            "photo"
+            "text";
+        padding: 18px;
+    }
+
+    .place img {
+        height: 220px;
+    }
+
+    .facts {
+        grid-template-columns: 120px 1fr;
+    }
+
+    .facts dt,
+    .facts dd {
+        padding: 10px 12px;
+    }
+}

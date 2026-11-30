@@ -1,0 +1,75 @@
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.highlight {
+    background-color: var(--card);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.highlight p {
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+}
+
+.highlight a {
+    color: var(--ink);
+    font-weight: 600;
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+.highlight a:hover {
+    text-decoration-color: var(--ink);
+}
+
+@media (max-width: 720px) {
+    .highlights {
+        grid-template-columns: 1fr;
+    }
+}
+
+.carousel {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 8px 0 12px;
+}
+
+.img-wrap {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.img-wrap img {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.carousel button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(18, 48, 61, 0.6);
+    color: #ffffff;
+    border: none;
+    font-size: 1.4rem;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.carousel button:hover {
+    background-color: var(--accent);
+}
+
+.carousel .prev { left: 12px; }
+.carousel .next { right: 12px; }
